@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norbert Odongkara | IT Specialist & Robotics Trainer</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="css/style1.css">
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle d-lg-none" id="mobileMenuToggle" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <!-- Profile Image -->
+            <div class="profile-image-wrapper">
+                <div class="profile-image">
+                    <img src="image/me.jpeg" alt="Norbert Odongkara">
+                </div>
+                <div class="status-indicator"></div>
+            </div>
+
+            <!-- Name & Title -->
+            <h1 class="profile-name">Norbert Odongkara</h1>
+            <p class="profile-title">IT Specialist | Developer | Robotics Trainer | Inovator| Problem Solver</p>
+
+            <!-- Social Links -->
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/odongkara-norbert-639607238/" class="social-link" aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://wa.me/256392993428" class="social-link" aria-label="WHATS-APP">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+                <!--
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+                -->
+                <a href="mailto:finnizomao@gmail.com" class="social-link" aria-label="Email">
+                    <i class="bi bi-envelope"></i>
+                </a>
+                
+            </div>
+
+            <!-- Navigation -->
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            <i class="bi bi-house-door"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <i class="bi bi-person"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resume" class="nav-link">
+                            <i class="bi bi-file-earmark-text"></i>
+                            <span>Resume</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portfolio" class="nav-link">
+                            <i class="bi bi-briefcase"></i>
+                            <span>Portfolio</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">
+                            <i class="bi bi-gear"></i>
+                            <span>Services</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <i class="bi bi-chat-dots"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Download CV Button -->
+            <!--<a href="#" class="download-cv-btn">
+                <i class="bi bi-download"></i>
+                Download CV
+            </a> -->
+        </div>
+    </aside>
+
+     <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section home-section">
+            <!-- Background Slideshow -->
+            <div class="slideshow-container">
+                <div class="slide active" style="background-image: url('image/aqua.png')"></div>
+                <div class="slide" style="background-image: url('image/rov.jpeg')"></div>
+                <div class="slide" style="background-image: url('image/Nhorbi.png')"></div>
+                <div class="slide" style="background-image: url('image/work.png')"></div>
+                <div class="slide" style="background-image: url('image/trac.png')"></div>
+                <div class="slide" style="background-image: url('image/repair.png')"></div>
+                <div class="slide-overlay"></div>
+            </div>
+
+            <!-- Home Content -->
+            <div class="home-content">
+                <div class="home-text">
+                    <p class="greeting">Welcome, I'm</p>
+                    <h2 class="hero-name">Norbert Odongkara</h2>
+                    <div class="typing-container">
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Passionate about leveraging technology to create innovative solutions 
+                        and inspire the next generation of tech enthusiasts.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-hero">
+                            <i class="bi bi-chat-dots"></i>
+                            Get In Touch
+                        </a>
+                        <a href="#portfolio" class="btn btn-outline-light btn-hero">
+                            <i class="bi bi-briefcase"></i>
+                            View Portfolio
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <span>Scroll Down</span>
+                    <div class="scroll-arrow">
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-lg-5 mb-5 mb-lg-0">
+                        <div class="about-image-wrapper">
+                            <div class="about-image">
+                                <img src="image/pic.jpeg" alt="Norbert Odongkara">
+                            </div>
+                            <div class="about-shape"></div>
+                            <div class="experience-badge">
+                                <span class="exp-number">5+</span>
+                                <span class="exp-text">Years Experience</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="about-content">
+                            <h3 class="about-heading">Passionate Technologist & Mentor</h3>
+                            
+                            <p class="about-text">
+                                    I’m someone who genuinely enjoys building things, solving problems, and sharing knowledge with others. 
+                                    For me, technology is not just about code or devices — it’s about creating solutions that make everyday life better.
+                                </p>
+
+                                <p class="about-text">
+                                    A big part of my journey has been working with young learners, introducing them to robotics and helping them discover 
+                                    what they’re capable of. Seeing someone understand a concept or build something for the first time is something I truly enjoy.
+                                </p>
+
+                                <p class="about-text">
+                                    Outside of work, I’m always exploring new ideas, experimenting with projects, and finding better ways to do things. 
+                                    I value curiosity, growth, and meaningful impact, and I’m always open to learning, collaborating, and building something worthwhile.
+                                </p>
+                            <div class="about-values">
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-lightbulb"></i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h4>Curiosity</h4>
+                                        <p>Always asking "what if?" and exploring new possibilities</p>
+                                    </div>
+                                </div>
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-graph-up-arrow"></i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h4>Growth</h4>
+                                        <p>Committed to continuous learning and improvement</p>
+                                    </div>
+                                </div>
+                                <div class="value-item">
+                                    <div class="value-icon">
+                                        <i class="bi bi-people"></i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h4>Impact</h4>
+                                        <p>Creating solutions that make a real difference</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="section resume-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Journey</span>
+                    <h2 class="section-title">Resume</h2>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Education -->
+                    <div class="col-lg-6">
+                        <div class="resume-card">
+                            <div class="resume-card-header">
+                                <div class="resume-icon">
+                                    <i class="bi bi-mortarboard"></i>
+                                </div>
+                                <h3>Education</h3>
+                            </div>
+                            <div class="resume-card-body">
+                                <div class="resume-item">
+                                    <div class="resume-item-dot"></div>
+                                    <div class="resume-item-content">
+                                        <span class="resume-date">Starting August 2026</span>
+                                        <h4>Master's in Artificial Intelligence</h4>
+                                        <p>Advanced studies in AI, machine learning, and intelligent systems design. Focus on practical applications and research.</p>
+                                    </div>
+                                </div>
+                                <div class="resume-item">
+                                    <div class="resume-item-dot"></div>
+                                    <div class="resume-item-content">
+                                        <span class="resume-date">Completed</span>
+                                        <h4>Bachelor's Degree in Computer Science</h4>
+                                        <p>Comprehensive foundation in programming, algorithms, data structures, software engineering, and systems design.</p>
+                                    </div>
+                                </div>
+                                <div class="resume-item">
+                                <div class="resume-item-dot"></div>
+                                <div class="resume-item-content">
+                                    <span class="resume-date">Certified</span>
+                                    <h4>OpenStreetMap with AI</h4>
+                                    <p>Trained in using OpenStreetMap and AI tools for mapping, data collection, and building location-based solutions.</p>
+                                </div>
+                               </div>
+                                <div class="resume-item">
+                                    <div class="resume-item-dot"></div>
+                                    <div class="resume-item-content">
+                                        <span class="resume-date">Ongoing</span>
+                                        <h4>Professional Certifications</h4>
+                                        <p>Open AI street mapping,and emerging technologies.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience -->
+                    <div class="col-lg-6">
+                        <div class="resume-card">
+                            <div class="resume-card-header">
+                                <div class="resume-icon">
+                                    <i class="bi bi-briefcase"></i>
+                                </div>
+                                <h3>Experience</h3>
+                            </div>
+                            <div class="resume-card-body">
+                                <div class="resume-item">
+                                    <div class="resume-item-dot"></div>
+                                    <div class="resume-item-content">
+                                        <span class="resume-date">Current</span>
+                                        <h4>Technical Associate</h4>
+                                        <p class="resume-company">Future Fundi</p>
+                                        <ul class="resume-tasks">
+                                            <li>Supporting technical operations and innovative solution development</li>
+                                            <li>Participating in training programs and knowledge transfer initiatives</li>
+                                            <li>Collaborating on cutting-edge technology projects</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="resume-item">
+                                    <div class="resume-item-dot"></div>
+                                    <div class="resume-item-content">
+                                        <span class="resume-date">Freelance</span>
+                                        <h4>Robotics Trainer</h4>
+                                        <p class="resume-company">Independent</p>
+                                        <ul class="resume-tasks">
+                                            <li>Designing and delivering robotics curricula for young learners</li>
+                                            <li>Mentoring students in Arduino, sensors, and automation</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div class="skills-section">
+                    <h3 class="skills-title">Skills & Expertise</h3>
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <div class="skill-category">
+                                <h4><i class="bi bi-code-slash"></i> Technical Skills</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">Arduino</span>
+                                    <span class="skill-tag">Web Development</span>
+                                    <span class="skill-tag">Robotics</span>
+                                    <span class="skill-tag">Embedded Systems</span>
+                                    <span class="skill-tag">IoT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="skill-category">
+                                <h4><i class="bi bi-tools"></i> Tools & Platforms</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">VS Code</span>
+                                    <span class="skill-tag">XAMPP</span>
+                                    <span class="skill-tag">RemoteXY</span>
+                                    <span class="skill-tag">Git</span>
+                                    <span class="skill-tag">Fritzing</span>
+                                    <span class="skill-tag">SolidWorks</span>
+                                    <span class="skill-tag">Tinkercad</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="skill-category">
+                                <h4><i class="bi bi-people"></i> Soft Skills</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Communication</span>
+                                    <span class="skill-tag">Teamwork</span>
+                                    <span class="skill-tag">Problem-Solving</span>
+                                    <span class="skill-tag">Leadership</span>
+                                    <span class="skill-tag">Mentoring</span>
+                                    <span class="skill-tag">Adaptability</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Work</span>
+                    <h2 class="section-title">Portfolio</h2>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Smart Irrigation System -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/irrigation.jpeg" alt="Smart Irrigation System">
+                                    <div class="card-front-overlay">
+                                        <h4>Smart Irrigation System</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h4>Smart Irrigation System</h4>
+                                    <p>Automated irrigation system using soil moisture sensors and Arduino to optimize water usage for agricultural applications.</p>
+                                    <div class="tech-used">
+                                        <span>Arduino</span>
+                                        <span>Sensors</span>
+                                        <span>C++</span>
+                                        <span>IoT</span>
+                                    </div>
+                                <!-- <a href="#" class="project-link">View Project <i class="bi bi-arrow-right"></i></a>-->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--CAD Design -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/robooo.jpeg" alt="Robotic Arm System">
+                                    <div class="card-front-overlay">
+                                        <h4>CAD Design</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                <h4>CAD Design</h4>
+                                <p>Demonstrates my skills in computer-aided design, creating precise 2D and 3D models for engineering and prototyping purposes. Focused on accuracy, structure, and functional design.</p>
+                                <div class="tech-used">
+                                    <span>CAD</span>
+                                    <span>3D Simulation</span>
+                                    <span>3D Modeling</span>
+                                </div>
+                              </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Robotics Training Projects -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/electro.jpeg" alt="Robotics Training Projects">
+                                    <div class="card-front-overlay">
+                                        <h4>Robotics Training Projects</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h4>Robotics Training Projects</h4>
+                                    <p>Educational robotics curriculum and projects developed for training young learners in programming, electronics, and automation.</p>
+                                    <div class="tech-used">
+                                        <span>Arduino</span>
+                                        <span>Scratch</span>
+                                        <span>Python</span>
+                                        <span>PictoBlox</span>
+                                        <span>Sensors</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Development Projects -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/webi.png" alt="Web Development Projects">
+                                    <div class="card-front-overlay">
+                                        <h4>Web Development Projects</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h4>Web Development Projects</h4>
+                                    <p>Responsive websites and web applications built for clients across various industries, focusing on usability and performance.</p>
+                                    <div class="tech-used">
+                                        <span>HTML/CSS</span>
+                                        <span>JavaScript</span>
+                                        <span>Bootstrap</span>
+                                        <span>MySQL</span>
+                                        <span>PHP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Home Automation System-->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/home.png" alt="Home Automation">
+                                    <div class="card-front-overlay">
+                                        <h4>Home Automation System</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h4>Home Automation System</h4>
+                                    <p>Smart home automation system built with ESP32, enabling remote control of appliances through a mobile interface. Focused on improving convenience, energy efficiency, and real-time device monitoring.</p>
+                                    <div class="tech-used">
+                                        <span>ESP32</span>
+                                        <span>RemoteXY</span>
+                                        <span>Wi-Fi</span>
+                                        <span>Relays</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Monitoring Dashboard -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <img src="image/work.png" alt="System maintenance & Repair">
+                                    <div class="card-front-overlay">
+                                        <h4>System maintenance & Repair</h4>
+                                    </div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h4>System Maintenance & Repair</h4>
+                                    <p>Professional maintenance and repair of hardware and software systems, including diagnostics, fault resolution, upgrades, and performance optimization.</p>
+                                    <div class="tech-used">
+                                    <span>Diagnostics</span>
+                                    <span>Repair</span>
+                                    <span>Troubleshooting</span>
+                                    <span>Upgrades</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Offer</span>
+                    <h2 class="section-title">Services</h2>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Web Development -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <h4>Web Development</h4>
+                            <p>Custom responsive websites and web applications built with modern technologies. From landing pages to full-featured web apps.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Responsive Design</li>
+                                <li><i class="bi bi-check2"></i> SEO Optimized</li>
+                                <li><i class="bi bi-check2"></i> Fast Loading</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Robotics Training -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card featured">
+                            <div class="featured-badge">Popular</div>
+                            <div class="service-icon">
+                                <i class="bi bi-robot"></i>
+                            </div>
+                            <h4>Robotics Training</h4>
+                            <p>Comprehensive robotics education programs for schools, organizations, and individuals. Hands-on learning with real projects.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Curriculum Design</li>
+                                <li><i class="bi bi-check2"></i> Hands-on Projects</li>
+                                <li><i class="bi bi-check2"></i> All Skill Levels</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- IT Support -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="bi bi-headset"></i>
+                            </div>
+                            <h4>IT Support</h4>
+                            <p>Technical support and consultation for individuals and businesses. Troubleshooting, setup, and optimization services.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Remote Support</li>
+                                <li><i class="bi bi-check2"></i> System Setup</li>
+                                <li><i class="bi bi-check2"></i> Consultation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Maintenance & Repair -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="bi bi-tools"></i>
+                            </div>
+                            <h4>Maintenance & Repair</h4>
+                            <p>Hardware and software maintenance, repair services for computers, electronics, and IoT devices.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Diagnostics</li>
+                                <li><i class="bi bi-check2"></i> Component Repair</li>
+                                <li><i class="bi bi-check2"></i> Upgrades</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Hardware Programming -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="bi bi-cpu"></i>
+                            </div>
+                            <h4>Hardware Programming</h4>
+                            <p>Embedded systems programming and IoT solutions. Arduino, ESP32, and custom hardware projects.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Custom Solutions</li>
+                                <li><i class="bi bi-check2"></i> Sensor Integration</li>
+                                <li><i class="bi bi-check2"></i> Automation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Graphics Design -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="bi bi-palette"></i>
+                            </div>
+                            <h4>Graphics Design</h4>
+                            <p>Creative visual design for digital and print media. Logos, branding, marketing materials, and UI design.</p>
+                            <ul class="service-features">
+                                <li><i class="bi bi-check2"></i> Logo Design</li>
+                                <li><i class="bi bi-check2"></i> Brand Identity</li>
+                                <li><i class="bi bi-check2"></i> Marketing Assets</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <div class="contact-info">
+                            <h3>Let's work together</h3>
+                            <p>Have a project in mind or want to collaborate? I'd love to hear from you. Drop me a message and I'll get back to you as soon as possible.</p>
+                            
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="bi bi-geo-alt"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Location</h4>
+                                        <p>Kampala, Uganda</p>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="bi bi-envelope"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Email</h4>
+                                        <p>finnizomao@email.com</p>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="bi bi-telephone"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Phone</h4>
+                                        <p>+256 392 993 428</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-social">
+                                <h4>Follow Me</h4>
+                                <div class="social-icons">
+                                    <a href="https://www.linkedin.com/in/odongkara-norbert-639607238/" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" class="social-icon"><i class="bi bi-github"></i></a>
+                                    <a href="https://wa.me/256392993428" class="social-icon"><i class="bi bi-whatsapp"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-form-wrapper">
+                            <form action="https://formspree.io/f/mojrwoek" method="POST" id="contactForm" class="contact-form">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="name" class="form-label">Your Name</label>
+                                            <input type="text" id="name" name="name" class="form-control" placeholder="Nhorbert" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="email" class="form-label">Your Email</label>
+                                            <input type="email" id="email" name="email" class="form-control" placeholder="nhorbert@example.com" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="subject" class="form-label">Subject</label>
+                                            <input type="text" id="subject" name="subject" class="form-control" placeholder="Project Inquiry" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="message" class="form-label">Message</label>
+                                            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Tell me about your project..." required></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-submit">
+                                            <span>Send Message</span>
+                                            <i class="bi bi-send"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <p>&copy; 2026 Norbert Odongkara. All rights reserved.</p>
+                    <p>Designed & Built with passion</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script1.js"></script>
+</body>
+</html>
